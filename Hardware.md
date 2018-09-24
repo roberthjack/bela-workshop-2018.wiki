@@ -38,5 +38,5 @@ We are now ready to run this example and hear what it sounds like. To run the pr
 
 [Picture of the IDE with the run button highlighted]
 
-[Bela and Pure Data]()
+[Bela and Pure Data](bela-and-pure-data)
 
