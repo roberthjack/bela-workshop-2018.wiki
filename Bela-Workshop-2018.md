@@ -1,5 +1,24 @@
 # Today's Schedule
 
+***
+
 ## Introduction
 * What is Bela
 * Getting Started
+  * Hardware
+  * The Bela IDE
+
+## Building a sampler
+* Button and LED
+  * Triggering a sample
+  * Making a button into a latch
+* Force Sensor
+  * Visualising a sensor
+  * Controlling sample playback speed
+* Potentiometer
+  * Adding an effect
+* Microphone
+  * Recording in your own samples
+* Sequencing the sample playback
+  * With another button, shifting through an array
+  * With a trigger signal from a drum machine
