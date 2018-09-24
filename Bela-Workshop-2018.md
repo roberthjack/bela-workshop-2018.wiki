@@ -7,6 +7,7 @@
 * Getting Started
   * Hardware
   * The Bela IDE
+  * Pure Data and Bela
 
 ## Building a sampler
 * Button and LED
