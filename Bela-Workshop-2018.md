@@ -3,7 +3,7 @@
 ***
 
 ## Introduction
-* What is Bela
+* The Bela Platform
 * Getting Started
   * Hardware
   * The Bela IDE
