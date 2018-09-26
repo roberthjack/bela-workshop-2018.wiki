@@ -10,10 +10,10 @@
   * Pure Data and Bela
 
 ## Building a sampler
-* [Button and LED](Button and LED)
+* [Button and LED](Button-and-LED)
   * Triggering a sample
   * Making a button into a latch
-* [Pressure Sensor](Pressure Sensor)
+* [Pressure Sensor](Pressure-Sensor)
   * Visualising a sensor
   * Controlling sample playback speed
 * [Potentiometer](Potentiometer)
