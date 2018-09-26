@@ -1,0 +1,1 @@
+Ability to record the base sample by holding the button.
