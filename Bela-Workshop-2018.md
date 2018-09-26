@@ -10,15 +10,15 @@
   * Pure Data and Bela
 
 ## Building a sampler
-* Button and LED
+* [Button and LED](Button and LED)
   * Triggering a sample
   * Making a button into a latch
-* Force Sensor
+* [Pressure Sensor](Pressure Sensor)
   * Visualising a sensor
   * Controlling sample playback speed
-* Potentiometer
+* [Potentiometer](Potentiometer)
   * Adding an effect
-* Microphone
+* [Microphone](Microphone)
   * Recording in your own samples
 * Sequencing the sample playback
   * With another button, shifting through an array
